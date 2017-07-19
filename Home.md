@@ -1,0 +1,1 @@
+After running crawlerd for a duration, I find that the RES in top is much larger the total memory in use of pprof. After doing some google search, found this [link](https://stackoverflow.com/questions/16516189/why-total-mb-in-golang-heap-profile-is-less-than-res-in-top).
